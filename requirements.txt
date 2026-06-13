@@ -1,0 +1,15 @@
+# Main pipeline (CheXagent needs a SEPARATE env with transformers==4.40.0; see README)
+torch>=2.4
+transformers==4.57.*
+peft>=0.11
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+pillow
+tqdm
+matplotlib
+einops
+pydicom
+torchxrayvision   # DenseNet/ResNet CXR Grad-CAM baselines

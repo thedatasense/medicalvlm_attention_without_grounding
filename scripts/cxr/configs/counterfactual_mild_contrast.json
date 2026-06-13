@@ -1,0 +1,8 @@
+{
+    "mode": "mild_contrast",
+    "model": "base",
+    "device": "cuda",
+    "max_samples": 500,
+    "seed": 42,
+    "dataset": "padchest"
+}

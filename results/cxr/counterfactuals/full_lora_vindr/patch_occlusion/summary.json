@@ -1,0 +1,120 @@
+{
+  "spearman_causal_vs_attn": {
+    "mean": 0.0527,
+    "ci_lo": 0.0425,
+    "ci_hi": 0.0633
+  },
+  "l1_causal_vs_attn": {
+    "mean": 1.5513,
+    "ci_lo": 1.5194,
+    "ci_hi": 1.5821
+  },
+  "visual_inertia": {
+    "mean": 0.1414,
+    "ci_lo": 0.1287,
+    "ci_hi": 0.1547
+  },
+  "full_occlusion_delta": {
+    "mean": 0.3577,
+    "ci_lo": 0.0335,
+    "ci_hi": 0.6698
+  },
+  "causal_map_max_delta": {
+    "mean": 0.7223,
+    "ci_lo": 0.6194,
+    "ci_hi": 0.8369
+  },
+  "causal_amim": {
+    "mean": 0.133,
+    "ci_lo": 0.1131,
+    "ci_hi": 0.1541
+  },
+  "attn_amim": {
+    "mean": 0.105,
+    "ci_lo": 0.0938,
+    "ci_hi": 0.1152
+  },
+  "amim_diff": {
+    "mean": 0.028,
+    "ci_lo": 0.0125,
+    "ci_hi": 0.0443
+  },
+  "amim_permutation_p": 0.0005,
+  "n_bbox_samples": 300,
+  "per_pathology": {
+    "Aortic enlargement": {
+      "n": 44,
+      "mean": 0.0797,
+      "ci_lo": 0.0562,
+      "ci_hi": 0.106
+    },
+    "Calcification": {
+      "n": 28,
+      "mean": 0.0139,
+      "ci_lo": -0.0138,
+      "ci_hi": 0.0427
+    },
+    "Cardiomegaly": {
+      "n": 74,
+      "mean": 0.0501,
+      "ci_lo": 0.0321,
+      "ci_hi": 0.0689
+    },
+    "Consolidation": {
+      "n": 1,
+      "mean": 0.1483,
+      "ci_lo": 0.1483,
+      "ci_hi": 0.1483
+    },
+    "ILD": {
+      "n": 3,
+      "mean": 0.0097,
+      "ci_lo": -0.0814,
+      "ci_hi": 0.1148
+    },
+    "Infiltration": {
+      "n": 4,
+      "mean": 0.0316,
+      "ci_lo": -0.0944,
+      "ci_hi": 0.1249
+    },
+    "Lung Opacity": {
+      "n": 34,
+      "mean": 0.0419,
+      "ci_lo": 0.0146,
+      "ci_hi": 0.0687
+    },
+    "Nodule/Mass": {
+      "n": 4,
+      "mean": 0.0145,
+      "ci_lo": -0.0028,
+      "ci_hi": 0.0319
+    },
+    "Other lesion": {
+      "n": 13,
+      "mean": 0.0345,
+      "ci_lo": -0.0232,
+      "ci_hi": 0.0919
+    },
+    "Pleural effusion": {
+      "n": 42,
+      "mean": 0.1128,
+      "ci_lo": 0.0848,
+      "ci_hi": 0.1421
+    },
+    "Pleural thickening": {
+      "n": 9,
+      "mean": 0.0276,
+      "ci_lo": 0.0031,
+      "ci_hi": 0.0563
+    },
+    "Pulmonary fibrosis": {
+      "n": 44,
+      "mean": 0.0225,
+      "ci_lo": -0.0075,
+      "ci_hi": 0.0515
+    }
+  },
+  "n_records": 300,
+  "mode": "patch_occlusion"
+}

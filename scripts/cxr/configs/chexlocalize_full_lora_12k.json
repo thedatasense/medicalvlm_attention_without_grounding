@@ -1,0 +1,12 @@
+{
+    "dataset_root": "${DATA_ROOT}/CheXlocalize",
+    "split": "val",
+    "model": "full_lora_12k",
+    "output_dir": "results/cxr/chexlocalize",
+    "saliency_methods": ["raw_attention_mean", "attention_rollout", "grad_token_attrib", "winsor_cam"],
+    "max_samples": null,
+    "seed": 42,
+    "device": "cuda",
+    "n_bootstrap": 2000,
+    "n_permutations": 10000
+}

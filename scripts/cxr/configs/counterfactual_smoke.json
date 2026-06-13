@@ -1,0 +1,10 @@
+{
+    "mode": "patch_occlusion",
+    "model": "base",
+    "device": "cuda",
+    "max_samples": 2,
+    "seed": 42,
+    "saliency_method": "raw_attention_mean",
+    "dataset": "padchest",
+    "save_debug_overlays": true
+}

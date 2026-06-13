@@ -1,0 +1,576 @@
+{
+  "spearman_causal_vs_attn": {
+    "mean": -0.1153,
+    "ci_lo": -0.1357,
+    "ci_hi": -0.0948
+  },
+  "l1_causal_vs_attn": {
+    "mean": 1.3879,
+    "ci_lo": 1.3667,
+    "ci_hi": 1.4091
+  },
+  "visual_inertia": {
+    "mean": 0.0969,
+    "ci_lo": 0.0888,
+    "ci_hi": 0.1047
+  },
+  "full_occlusion_delta": {
+    "mean": -0.0728,
+    "ci_lo": -0.1159,
+    "ci_hi": -0.0294
+  },
+  "causal_map_max_delta": {
+    "mean": 0.6993,
+    "ci_lo": 0.6582,
+    "ci_hi": 0.7449
+  },
+  "causal_amim": {
+    "mean": 0.1601,
+    "ci_lo": 0.1434,
+    "ci_hi": 0.1771
+  },
+  "attn_amim": {
+    "mean": 0.0922,
+    "ci_lo": 0.0809,
+    "ci_hi": 0.1037
+  },
+  "amim_diff": {
+    "mean": 0.068,
+    "ci_lo": 0.0547,
+    "ci_hi": 0.0809
+  },
+  "amim_permutation_p": 0.0,
+  "n_bbox_samples": 474,
+  "per_pathology": {
+    "NSG tube": {
+      "n": 4,
+      "mean": -0.0168,
+      "ci_lo": -0.3902,
+      "ci_hi": 0.2048
+    },
+    "Normal": {
+      "n": 120,
+      "mean": 0.1335,
+      "ci_lo": 0.1122,
+      "ci_hi": 0.1545
+    },
+    "adenopathy": {
+      "n": 2,
+      "mean": 0.1699,
+      "ci_lo": 0.1659,
+      "ci_hi": 0.1738
+    },
+    "air trapping": {
+      "n": 23,
+      "mean": -0.1827,
+      "ci_lo": -0.2849,
+      "ci_hi": -0.0751
+    },
+    "alveolar pattern": {
+      "n": 11,
+      "mean": -0.3351,
+      "ci_lo": -0.4055,
+      "ci_hi": -0.2473
+    },
+    "aortic atheromatosis": {
+      "n": 17,
+      "mean": -0.2329,
+      "ci_lo": -0.3279,
+      "ci_hi": -0.1234
+    },
+    "aortic button enlargement": {
+      "n": 3,
+      "mean": -0.051,
+      "ci_lo": -0.316,
+      "ci_hi": 0.2383
+    },
+    "aortic elongation": {
+      "n": 27,
+      "mean": -0.3693,
+      "ci_lo": -0.4356,
+      "ci_hi": -0.2903
+    },
+    "apical pleural thickening": {
+      "n": 12,
+      "mean": -0.1672,
+      "ci_lo": -0.2905,
+      "ci_hi": -0.0338
+    },
+    "atelectasis": {
+      "n": 2,
+      "mean": -0.1004,
+      "ci_lo": -0.2479,
+      "ci_hi": 0.0472
+    },
+    "azygos lobe": {
+      "n": 3,
+      "mean": 0.0389,
+      "ci_lo": -0.1393,
+      "ci_hi": 0.172
+    },
+    "bronchiectasis": {
+      "n": 6,
+      "mean": -0.1555,
+      "ci_lo": -0.3252,
+      "ci_hi": 0.0695
+    },
+    "bronchovascular markings": {
+      "n": 3,
+      "mean": -0.1419,
+      "ci_lo": -0.4356,
+      "ci_hi": 0.18
+    },
+    "bullas": {
+      "n": 1,
+      "mean": -0.1852,
+      "ci_lo": -0.1852,
+      "ci_hi": -0.1852
+    },
+    "calcified adenopathy": {
+      "n": 1,
+      "mean": 0.0287,
+      "ci_lo": 0.0287,
+      "ci_hi": 0.0287
+    },
+    "calcified densities": {
+      "n": 3,
+      "mean": -0.0407,
+      "ci_lo": -0.3613,
+      "ci_hi": 0.2123
+    },
+    "calcified granuloma": {
+      "n": 6,
+      "mean": -0.0276,
+      "ci_lo": -0.2353,
+      "ci_hi": 0.1719
+    },
+    "calcified pleural thickening": {
+      "n": 1,
+      "mean": -0.0108,
+      "ci_lo": -0.0108,
+      "ci_hi": -0.0108
+    },
+    "callus rib fracture": {
+      "n": 8,
+      "mean": -0.2295,
+      "ci_lo": -0.3788,
+      "ci_hi": -0.0895
+    },
+    "cardiomegaly": {
+      "n": 35,
+      "mean": -0.2579,
+      "ci_lo": -0.319,
+      "ci_hi": -0.193
+    },
+    "cavitation": {
+      "n": 1,
+      "mean": 0.2447,
+      "ci_lo": 0.2447,
+      "ci_hi": 0.2447
+    },
+    "central venous catheter via jugular vein": {
+      "n": 4,
+      "mean": -0.01,
+      "ci_lo": -0.3043,
+      "ci_hi": 0.2243
+    },
+    "central venous catheter via subclavian vein": {
+      "n": 3,
+      "mean": -0.1219,
+      "ci_lo": -0.4175,
+      "ci_hi": 0.0696
+    },
+    "chronic changes": {
+      "n": 39,
+      "mean": -0.1926,
+      "ci_lo": -0.277,
+      "ci_hi": -0.1075
+    },
+    "consolidation": {
+      "n": 2,
+      "mean": -0.0144,
+      "ci_lo": -0.2822,
+      "ci_hi": 0.2533
+    },
+    "costochondral junction hypertrophy": {
+      "n": 2,
+      "mean": 0.0813,
+      "ci_lo": -0.1435,
+      "ci_hi": 0.306
+    },
+    "costophrenic angle blunting": {
+      "n": 18,
+      "mean": -0.1543,
+      "ci_lo": -0.2413,
+      "ci_hi": -0.073
+    },
+    "dai": {
+      "n": 1,
+      "mean": 0.1134,
+      "ci_lo": 0.1134,
+      "ci_hi": 0.1134
+    },
+    "descendent aortic elongation": {
+      "n": 4,
+      "mean": -0.3249,
+      "ci_lo": -0.4962,
+      "ci_hi": -0.0306
+    },
+    "diaphragmatic eventration": {
+      "n": 4,
+      "mean": -0.1163,
+      "ci_lo": -0.3337,
+      "ci_hi": 0.101
+    },
+    "dual chamber device": {
+      "n": 3,
+      "mean": 0.1179,
+      "ci_lo": 0.0249,
+      "ci_hi": 0.2581
+    },
+    "end on vessel": {
+      "n": 2,
+      "mean": -0.1216,
+      "ci_lo": -0.4098,
+      "ci_hi": 0.1667
+    },
+    "endotracheal tube": {
+      "n": 1,
+      "mean": -0.1446,
+      "ci_lo": -0.1446,
+      "ci_hi": -0.1446
+    },
+    "fibrotic band": {
+      "n": 15,
+      "mean": -0.2471,
+      "ci_lo": -0.3502,
+      "ci_hi": -0.135
+    },
+    "flattened diaphragm": {
+      "n": 1,
+      "mean": -0.3142,
+      "ci_lo": -0.3142,
+      "ci_hi": -0.3142
+    },
+    "goiter": {
+      "n": 2,
+      "mean": -0.0112,
+      "ci_lo": -0.1476,
+      "ci_hi": 0.1253
+    },
+    "granuloma": {
+      "n": 2,
+      "mean": -0.0472,
+      "ci_lo": -0.3756,
+      "ci_hi": 0.2811
+    },
+    "ground glass pattern": {
+      "n": 1,
+      "mean": 0.1139,
+      "ci_lo": 0.1139,
+      "ci_hi": 0.1139
+    },
+    "gynecomastia": {
+      "n": 5,
+      "mean": -0.0836,
+      "ci_lo": -0.3515,
+      "ci_hi": 0.139
+    },
+    "heart valve calcified": {
+      "n": 1,
+      "mean": -0.0722,
+      "ci_lo": -0.0722,
+      "ci_hi": -0.0722
+    },
+    "hemidiaphragm elevation": {
+      "n": 6,
+      "mean": -0.3159,
+      "ci_lo": -0.4414,
+      "ci_hi": -0.1582
+    },
+    "hiatal hernia": {
+      "n": 7,
+      "mean": -0.1985,
+      "ci_lo": -0.3008,
+      "ci_hi": -0.0956
+    },
+    "hilar congestion": {
+      "n": 3,
+      "mean": -0.3306,
+      "ci_lo": -0.3727,
+      "ci_hi": -0.3072
+    },
+    "hilar enlargement": {
+      "n": 4,
+      "mean": 0.0355,
+      "ci_lo": -0.2557,
+      "ci_hi": 0.2259
+    },
+    "humeral fracture": {
+      "n": 1,
+      "mean": -0.5113,
+      "ci_lo": -0.5113,
+      "ci_hi": -0.5113
+    },
+    "hyperinflated lung": {
+      "n": 1,
+      "mean": -0.5764,
+      "ci_lo": -0.5764,
+      "ci_hi": -0.5764
+    },
+    "hypoexpansion": {
+      "n": 1,
+      "mean": -0.5343,
+      "ci_lo": -0.5343,
+      "ci_hi": -0.5343
+    },
+    "increased density": {
+      "n": 11,
+      "mean": 0.1596,
+      "ci_lo": 0.085,
+      "ci_hi": 0.2252
+    },
+    "infiltrates": {
+      "n": 10,
+      "mean": 0.013,
+      "ci_lo": -0.1578,
+      "ci_hi": 0.1614
+    },
+    "interstitial pattern": {
+      "n": 16,
+      "mean": -0.1604,
+      "ci_lo": -0.2635,
+      "ci_hi": -0.0469
+    },
+    "kerley lines": {
+      "n": 1,
+      "mean": -0.3908,
+      "ci_lo": -0.3908,
+      "ci_hi": -0.3908
+    },
+    "kyphosis": {
+      "n": 3,
+      "mean": -0.3583,
+      "ci_lo": -0.4888,
+      "ci_hi": -0.1759
+    },
+    "laminar atelectasis": {
+      "n": 12,
+      "mean": -0.36,
+      "ci_lo": -0.4427,
+      "ci_hi": -0.2709
+    },
+    "lobar atelectasis": {
+      "n": 1,
+      "mean": -0.2091,
+      "ci_lo": -0.2091,
+      "ci_hi": -0.2091
+    },
+    "loculated fissural effusion": {
+      "n": 1,
+      "mean": -0.2054,
+      "ci_lo": -0.2054,
+      "ci_hi": -0.2054
+    },
+    "mammary prosthesis": {
+      "n": 4,
+      "mean": 0.2287,
+      "ci_lo": 0.1727,
+      "ci_hi": 0.312
+    },
+    "mastectomy": {
+      "n": 4,
+      "mean": -0.2717,
+      "ci_lo": -0.4401,
+      "ci_hi": -0.1033
+    },
+    "mediastinal enlargement": {
+      "n": 3,
+      "mean": -0.1185,
+      "ci_lo": -0.4696,
+      "ci_hi": 0.1997
+    },
+    "mediastinal mass": {
+      "n": 2,
+      "mean": -0.0423,
+      "ci_lo": -0.2254,
+      "ci_hi": 0.1407
+    },
+    "mediastinic lipomatosis": {
+      "n": 1,
+      "mean": -0.4076,
+      "ci_lo": -0.4076,
+      "ci_hi": -0.4076
+    },
+    "metal": {
+      "n": 5,
+      "mean": -0.135,
+      "ci_lo": -0.3603,
+      "ci_hi": 0.0793
+    },
+    "multiple nodules": {
+      "n": 1,
+      "mean": 0.1586,
+      "ci_lo": 0.1586,
+      "ci_hi": 0.1586
+    },
+    "nipple shadow": {
+      "n": 5,
+      "mean": 0.0974,
+      "ci_lo": 0.0081,
+      "ci_hi": 0.1798
+    },
+    "nodule": {
+      "n": 11,
+      "mean": 0.18,
+      "ci_lo": 0.1007,
+      "ci_hi": 0.2449
+    },
+    "non axial articular degenerative changes": {
+      "n": 1,
+      "mean": -0.3933,
+      "ci_lo": -0.3933,
+      "ci_hi": -0.3933
+    },
+    "obesity": {
+      "n": 1,
+      "mean": 0.0717,
+      "ci_lo": 0.0717,
+      "ci_hi": 0.0717
+    },
+    "osteosynthesis material": {
+      "n": 2,
+      "mean": 0.0253,
+      "ci_lo": -0.0731,
+      "ci_hi": 0.1236
+    },
+    "pacemaker": {
+      "n": 10,
+      "mean": 0.1035,
+      "ci_lo": 0.0349,
+      "ci_hi": 0.1524
+    },
+    "pectum excavatum": {
+      "n": 1,
+      "mean": -0.2295,
+      "ci_lo": -0.2295,
+      "ci_hi": -0.2295
+    },
+    "pleural effusion": {
+      "n": 9,
+      "mean": -0.3838,
+      "ci_lo": -0.4465,
+      "ci_hi": -0.3162
+    },
+    "pleural thickening": {
+      "n": 1,
+      "mean": 0.1149,
+      "ci_lo": 0.1149,
+      "ci_hi": 0.1149
+    },
+    "pseudonodule": {
+      "n": 8,
+      "mean": 0.2132,
+      "ci_lo": 0.142,
+      "ci_hi": 0.2884
+    },
+    "pulmonary artery enlargement": {
+      "n": 1,
+      "mean": 0.214,
+      "ci_lo": 0.214,
+      "ci_hi": 0.214
+    },
+    "pulmonary mass": {
+      "n": 2,
+      "mean": 0.2153,
+      "ci_lo": 0.1299,
+      "ci_hi": 0.3008
+    },
+    "sclerotic bone lesion": {
+      "n": 4,
+      "mean": -0.0417,
+      "ci_lo": -0.2858,
+      "ci_hi": 0.1251
+    },
+    "scoliosis": {
+      "n": 30,
+      "mean": -0.3641,
+      "ci_lo": -0.4042,
+      "ci_hi": -0.3242
+    },
+    "sternotomy": {
+      "n": 6,
+      "mean": -0.296,
+      "ci_lo": -0.438,
+      "ci_hi": -0.116
+    },
+    "supra aortic elongation": {
+      "n": 2,
+      "mean": -0.257,
+      "ci_lo": -0.3691,
+      "ci_hi": -0.1449
+    },
+    "surgery": {
+      "n": 2,
+      "mean": 0.1947,
+      "ci_lo": 0.0,
+      "ci_hi": 0.3894
+    },
+    "surgery lung": {
+      "n": 1,
+      "mean": 0.3108,
+      "ci_lo": 0.3108,
+      "ci_hi": 0.3108
+    },
+    "suture material": {
+      "n": 5,
+      "mean": 0.0415,
+      "ci_lo": -0.176,
+      "ci_hi": 0.2446
+    },
+    "thoracic cage deformation": {
+      "n": 3,
+      "mean": -0.2024,
+      "ci_lo": -0.4043,
+      "ci_hi": -0.0387
+    },
+    "tracheal shift": {
+      "n": 2,
+      "mean": -0.0786,
+      "ci_lo": -0.4333,
+      "ci_hi": 0.2762
+    },
+    "tracheostomy tube": {
+      "n": 2,
+      "mean": -0.0767,
+      "ci_lo": -0.1143,
+      "ci_hi": -0.0392
+    },
+    "vascular hilar enlargement": {
+      "n": 13,
+      "mean": -0.2296,
+      "ci_lo": -0.3286,
+      "ci_hi": -0.1202
+    },
+    "vertebral anterior compression": {
+      "n": 1,
+      "mean": -0.329,
+      "ci_lo": -0.329,
+      "ci_hi": -0.329
+    },
+    "vertebral degenerative changes": {
+      "n": 14,
+      "mean": -0.4555,
+      "ci_lo": -0.4992,
+      "ci_hi": -0.4037
+    },
+    "volume loss": {
+      "n": 3,
+      "mean": -0.4114,
+      "ci_lo": -0.4593,
+      "ci_hi": -0.3277
+    }
+  },
+  "n_records": 637,
+  "mode": "patch_occlusion"
+}

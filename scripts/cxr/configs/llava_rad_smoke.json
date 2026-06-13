@@ -1,0 +1,8 @@
+{
+    "model": "llava_rad",
+    "device": "cuda",
+    "max_mimic": 5,
+    "max_padchest": 5,
+    "resume": false,
+    "notes": "Smoke test: 5 samples per dataset. Run with: conda activate llavarad && python scripts/cxr/run_safety_eval.py --model llava_rad --max-mimic 5 --max-padchest 5"
+}
